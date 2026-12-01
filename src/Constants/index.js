@@ -262,7 +262,7 @@ const showcaseProjects = [
     image: "/images/third.png",
     bg: "bg-black",
     tags: ["React", "Three.js", "GSAP"],
-    live: "https://apple-theta-ochre.vercel.app/",
+    live: "https://apple-gray-two.vercel.app/",
     github: "https://github.com/abdulmannan010spn-bot",
   },
 {
