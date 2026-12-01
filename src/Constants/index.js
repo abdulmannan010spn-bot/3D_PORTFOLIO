@@ -280,7 +280,7 @@ const showcaseProjects = [
     image: "/images/fifth.png",
     bg: "bg-black",
     tags: ["React", "React Bits", "21 Dev"],
-    live: "https://github.com/abdulmannan010spn-bot",
+    live: "https://ossrndc.vercel.app/",
     github: "https://github.com/abdulmannan010spn-bot",
   },
 ];
